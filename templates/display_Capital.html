@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>CAPITAL</title>
+</head>
+<body>
+    <table border="5">
+        <tr>
+            <th>id</th>
+            <th>capital_name</th>
+            <th>Country_id</th>           
+            
+        </tr>
+        
+        {% for cap in QLCPO %}
+        <tr>
+            <td>{{cap.pk}}</td>
+            <td>{{cap.capital_name}}</td>
+            <td>{{cap.Country_id}}</td>
+          
+        </tr>
+        {% endfor %}
+
+    </table>
+</body>
+</html>
